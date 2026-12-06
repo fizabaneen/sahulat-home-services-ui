@@ -100,11 +100,17 @@ function Home() {
           </p>
         </div>
         <div className="relative min-h-[190px] lg:min-h-[316px]">
-          <img
-            src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1400&q=85"
-            alt={t('categories.homeServices.title')}
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            aria-hidden="true"
             className="absolute inset-0 h-full w-full object-cover object-center"
-          />
+          >
+            <source src="/assets/sahulat_hero_vid.mp4" type="video/mp4" />
+          </video>
           <div className="absolute inset-0 bg-gradient-to-r from-mint/55 via-transparent to-transparent" />
         </div>
       </section>

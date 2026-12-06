@@ -21,7 +21,7 @@
 
   /* Default page background, font family, and body text color (#2B3644) */
   body {
-    @apply bg-white font-sans font-normal text-base text-body antialiased;
+    @apply bg-[#F7FAF7] font-sans font-normal text-base text-body antialiased;
   }
 
   /* Switch to Noto Nastaliq Urdu with comfortable line height when Urdu is active */

@@ -28,7 +28,7 @@ function Header() {
 
   return (
     <header
-      className="w-full max-w-full border-b border-slate-200 bg-white"
+      className="w-full max-w-full border-b border-slate-200 bg-[#F7FAF7]"
       onKeyDown={(e) => e.key === 'Escape' && setIsMenuOpen(false)}
     >
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-2 sm:px-6 lg:px-8">
@@ -36,11 +36,9 @@ function Header() {
           to="/"
           className="inline-flex min-h-[44px] min-w-0 shrink-0 items-center gap-2 rounded-lg px-1 py-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-sahulat-blue"
         >
-          <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-sahulat-green text-sm font-bold text-white">
-            S
-          </span>
-          <span className="whitespace-nowrap text-lg font-bold text-ink">
-            {t('brand')}<span className="text-sahulat-green">.</span>
+          <img src="/assets/logo_animation.gif" alt="" className="h-14 w-14 shrink-0 object-contain" />
+          <span className="whitespace-nowrap text-lg font-bold text-ink sm:text-xl">
+            {t('brand')}
           </span>
         </Link>
 

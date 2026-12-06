@@ -20,10 +20,10 @@ function Footer() {
           <div className="min-w-0">
             <Link
               to="/"
-              className="inline-flex min-h-[44px] items-center rounded-lg text-xl font-bold text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-sahulat-blue"
+              className="inline-flex min-h-[56px] items-center gap-2 rounded-lg text-xl font-bold text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-sahulat-blue sm:text-2xl"
             >
-              <span className="me-2 inline-flex h-9 w-9 items-center justify-center rounded-lg bg-sahulat-green text-sm text-white" aria-hidden="true">S</span>
-              {t('brand')}
+              <img src="/assets/logo_animation.gif" alt="" className="h-16 w-16 shrink-0 object-contain" />
+              <span>{t('brand')}</span>
             </Link>
             <p className="mt-3 max-w-sm text-sm leading-6 text-body">{t('footer.tagline')}</p>
             <p className="mt-3 flex max-w-sm items-start gap-2 text-sm leading-6 text-body">

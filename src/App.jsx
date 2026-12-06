@@ -10,7 +10,7 @@ import MyBookings from './pages/MyBookings';
 
 function Layout() {
   return (
-    <div className="flex min-h-screen w-full max-w-full flex-col overflow-x-hidden bg-white">
+    <div className="flex min-h-screen w-full max-w-full flex-col overflow-x-hidden bg-[#F7FAF7]">
       <Header />
       <div className="w-full max-w-full min-w-0 flex-1">
         <Outlet />
