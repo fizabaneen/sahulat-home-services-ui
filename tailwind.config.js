@@ -11,6 +11,7 @@ export default {
         mint: '#F3F8F4',
         white: '#FFFFFF',
         body: '#2B3644',
+        page: 'var(--page-bg)',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],

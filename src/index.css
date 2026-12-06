@@ -3,6 +3,7 @@
 @tailwind utilities;
 
 :root {
+  /* Light palette from the Sahulat design system. */
   --sahulat-green: #1E7A3E;
   --fresh-green: #2E9B4F;
   --sahulat-blue: #1D5FA8;
@@ -10,6 +11,145 @@
   --mint-surface: #F3F8F4;
   --white: #FFFFFF;
   --body-text: #2B3644;
+  --page-bg: #FFFFFF;
+}
+
+/* Dark surfaces and text keep the same Sahulat brand accents readable. */
+html.dark {
+  color-scheme: dark;
+  --page-bg: #101914;
+  --ink: #E5F0E8;
+  --body-text: #C0CCC4;
+  --mint-surface: #19251D;
+  --white: #202C24;
+}
+
+html.dark body { background-color: var(--page-bg); }
+html.dark .bg-white { background-color: var(--white); }
+html.dark .bg-mint { background-color: var(--mint-surface); }
+html.dark .bg-page { background-color: var(--page-bg); }
+html.dark .text-ink { color: var(--ink); }
+html.dark .text-body { color: var(--body-text); }
+html.dark .border-slate-100,
+html.dark .border-slate-200,
+html.dark .border-slate-300 { border-color: #39473D; }
+html.dark .bg-\[\#DCEFE1\] { background-color: #294332; }
+html.dark input,
+html.dark textarea,
+html.dark select { color-scheme: dark; }
+html.dark header nav a:hover,
+html.dark header nav a:focus-visible {
+  background-color: #1D5FA8;
+  color: #FFFFFF;
+}
+html:not(.dark) header nav a:hover:not([aria-current='page']),
+html:not(.dark) header nav a:focus-visible:not([aria-current='page']) {
+  background-color: #EAF2F8;
+  color: #1D5FA8;
+}
+.service-category-card:hover,
+.service-category-card:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgb(15 42 74 / 18%);
+}
+html:not(.dark) .service-category-card:hover,
+html:not(.dark) .service-category-card:focus-visible {
+  border-color: #1D5FA8;
+  background-color: #1D5FA8;
+}
+html:not(.dark) .service-category-card:hover :is(.text-ink, .text-body, .text-sahulat-green),
+html:not(.dark) .service-category-card:focus-visible :is(.text-ink, .text-body, .text-sahulat-green) {
+  color: #FFFFFF;
+}
+html.dark .service-category-card:hover,
+html.dark .service-category-card:focus-visible {
+  border-color: #1D5FA8;
+  background-color: #1D5FA8;
+}
+html.dark .service-category-card:hover :is(.text-ink, .text-body, .text-sahulat-green),
+html.dark .service-category-card:focus-visible :is(.text-ink, .text-body, .text-sahulat-green) {
+  color: #FFFFFF;
+}
+.service-category-card:hover .service-category-icon,
+.service-category-card:focus-visible .service-category-icon {
+  border-color: #FFFFFF;
+  background-color: #FFFFFF;
+  color: #1D5FA8;
+}
+html:not(.dark) .service-category-card:hover .service-category-icon,
+html:not(.dark) .service-category-card:focus-visible .service-category-icon,
+html.dark .service-category-card:hover .service-category-icon,
+html.dark .service-category-card:focus-visible .service-category-icon {
+  color: #1D5FA8;
+}
+
+.provider-card:hover,
+.provider-card:focus-within {
+  transform: translateY(-2px);
+  border-color: #1D5FA8;
+  background-color: #1D5FA8;
+  box-shadow: 0 12px 24px rgb(15 42 74 / 18%);
+}
+.provider-card:hover :is(.text-ink, .text-body, .text-sahulat-green, .text-sahulat-blue, .text-slate-500),
+.provider-card:focus-within :is(.text-ink, .text-body, .text-sahulat-green, .text-sahulat-blue, .text-slate-500) {
+  color: #FFFFFF;
+}
+.provider-card:hover .border-t,
+.provider-card:focus-within .border-t {
+  border-color: rgb(255 255 255 / 24%);
+}
+.provider-card:hover .provider-avatar,
+.provider-card:focus-within .provider-avatar {
+  background-color: #FFFFFF;
+  color: #1D5FA8;
+}
+
+@keyframes page-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes particle-drift {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-8deg); }
+  50% { transform: translate3d(0, -14px, 0) rotate(8deg); }
+}
+
+main { animation: page-enter 420ms ease-out both; }
+
+.ambient-particles {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ambient-particles span {
+  position: absolute;
+  color: #1E7A3E;
+  opacity: 0.12;
+  font-size: 1.25rem;
+  animation: particle-drift 7s ease-in-out infinite;
+}
+
+.ambient-particles span:nth-child(1) { top: 18%; left: 8%; }
+.ambient-particles span:nth-child(2) { top: 36%; right: 7%; animation-delay: -2s; }
+.ambient-particles span:nth-child(3) { top: 58%; left: 4%; animation-delay: -4s; }
+.ambient-particles span:nth-child(4) { top: 72%; right: 12%; animation-delay: -1s; }
+.ambient-particles span:nth-child(5) { top: 84%; left: 22%; animation-delay: -3s; }
+.ambient-particles span:nth-child(6) { top: 12%; right: 27%; animation-delay: -5s; }
+.ambient-particles span:nth-child(7) { top: 48%; right: 28%; animation-delay: -2.5s; }
+.ambient-particles span:nth-child(8) { top: 92%; right: 38%; animation-delay: -4.5s; }
+
+html.dark .ambient-particles span { color: #D9EEE0; opacity: 0.16; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 @layer base {
@@ -21,12 +161,41 @@
 
   /* Default page background, font family, and body text color (#2B3644) */
   body {
-    @apply bg-[#F7FAF7] font-sans font-normal text-base text-body antialiased;
+    @apply bg-page font-sans font-normal text-base text-body antialiased;
   }
 
-  /* Switch to Noto Nastaliq Urdu with comfortable line height when Urdu is active */
+  /* Nastaliq needs more vertical room to keep its connected glyphs legible. */
   html[lang='ur'] body {
-    @apply font-urdu leading-loose;
+    font-family: 'Noto Nastaliq Urdu', Inter, system-ui, sans-serif;
+    line-height: 2.15;
+  }
+
+  html[lang='ur'] :is(h1, h2, h3, h4) {
+    line-height: 1.9;
+    text-wrap: pretty;
+  }
+
+  html[lang='ur'] :is(button, input, select, textarea, a) {
+    line-height: 1.9;
+  }
+
+  html[lang='ur'] header nav a,
+  html[lang='ur'] header button {
+    min-height: 48px;
+  }
+
+  @media (max-width: 1023px) {
+    html[lang='ur'] header > div:first-child {
+      flex-wrap: wrap;
+    }
+
+    html[lang='ur'] header > div:first-child > a:first-child {
+      order: 1;
+    }
+
+    html[lang='ur'] header > div:first-child > div {
+      order: 2;
+    }
   }
 
   /* Ensure images never exceed their container width */

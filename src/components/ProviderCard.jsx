@@ -23,9 +23,9 @@ function ProviderCard({ provider }) {
   const visibleAreas = areas.slice(0, 2);
 
   return (
-    <article className="flex min-w-0 flex-col overflow-hidden rounded-lg border border-slate-200 bg-white transition-colors hover:border-sahulat-green/35">
+    <article className="provider-card flex min-w-0 flex-col overflow-hidden rounded-lg border border-slate-200 bg-white transition-all duration-200">
       <div className="flex min-w-0 flex-1 items-start gap-3 p-3 sm:p-3.5">
-        <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#DCEFE1] text-xs font-bold text-sahulat-green" aria-hidden="true">
+        <span className="provider-avatar inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#DCEFE1] text-xs font-bold text-sahulat-green" aria-hidden="true">
           {initials}
         </span>
         <div className="min-w-0 flex-1">

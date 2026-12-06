@@ -136,7 +136,7 @@ function Home() {
               <div className="flex h-full flex-col justify-between gap-4">
                 <div>
                   <div className="mb-4 flex items-center justify-between gap-2">
-                    <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-sahulat-green/15 bg-white text-sahulat-green">
+                    <div className="service-category-icon inline-flex h-10 w-10 items-center justify-center rounded-lg border border-sahulat-green/15 bg-white text-sahulat-green">
                       <Icon className="h-6 w-6" aria-hidden="true" />
                     </div>
                   </div>
@@ -155,7 +155,7 @@ function Home() {
               <Link
                 key={category.id}
                 to={`/providers?category=${encodeURIComponent(CATEGORY_VALUES[category.id])}`}
-                className="card block min-h-[170px] transition-colors hover:border-fresh-green focus:outline-none focus-visible:ring-2 focus-visible:ring-sahulat-blue focus-visible:ring-offset-2"
+                className="service-category-card card block min-h-[170px] transition-all duration-200 hover:border-sahulat-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-sahulat-blue focus-visible:ring-offset-2"
               >
                 {content}
               </Link>

@@ -10,12 +10,18 @@ import MyBookings from './pages/MyBookings';
 
 function Layout() {
   return (
-    <div className="flex min-h-screen w-full max-w-full flex-col overflow-x-hidden bg-[#F7FAF7]">
-      <Header />
-      <div className="w-full max-w-full min-w-0 flex-1">
-        <Outlet />
+    <div className="relative min-h-screen w-full max-w-full overflow-x-hidden">
+      <div className="ambient-particles" aria-hidden="true">
+        <span>✦</span><span>☾</span><span>★</span><span>✦</span>
+        <span>☾</span><span>✦</span><span>★</span><span>☾</span>
       </div>
-      <Footer />
+      <div className="relative z-10 flex min-h-screen w-full max-w-full flex-col">
+        <Header />
+        <div className="w-full max-w-full min-w-0 flex-1">
+          <Outlet />
+        </div>
+        <Footer />
+      </div>
     </div>
   );
 }
