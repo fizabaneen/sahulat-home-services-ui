@@ -4,7 +4,7 @@ import { MapPin } from 'lucide-react';
 import { useLanguage } from '../i18n';
 
 const SOCIAL_LINKS = [
-  { label: 'LinkedIn', href: 'https://linkedin.com/infizabaneen', address: 'linkedin.com/infizabaneen' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/fizabaneen', address: 'linkedin.com/in/fizabaneen' },
   { label: 'GitHub', href: 'https://github.com/fizabaneen', address: 'github.com/fizabaneen' },
   { label: 'X', href: 'https://x.com/fizabaneen', address: 'x.com/fizabaneen' },
   { label: 'Portfolio', href: 'https://www.fizabaneen.com', address: 'www.fizabaneen.com' },
