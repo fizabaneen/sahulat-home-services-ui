@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sahulat-green: #1E7A3E;
+  --fresh-green: #2E9B4F;
+  --sahulat-blue: #1D5FA8;
+  --ink: #0F2A4A;
+  --mint-surface: #F3F8F4;
+  --white: #FFFFFF;
+  --body-text: #2B3644;
+}
+
+@layer base {
+  /* Prevent horizontal overflow and enforce max-w-full on root elements */
+  html,
+  body {
+    @apply max-w-full overflow-x-hidden;
+  }
+
+  /* Default page background, font family, and body text color (#2B3644) */
+  body {
+    @apply bg-white font-sans font-normal text-base text-body antialiased;
+  }
+
+  /* Switch to Noto Nastaliq Urdu with comfortable line height when Urdu is active */
+  html[lang='ur'] body {
+    @apply font-urdu leading-loose;
+  }
+
+  /* Ensure images never exceed their container width */
+  img {
+    @apply h-auto max-w-full;
+  }
+
+  /* Headings use ink color (#0F2A4A) and semibold/bold weights */
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply text-ink font-semibold;
+  }
+
+  h1 {
+    @apply font-bold;
+  }
+}
+
+@layer components {
+  /* Primary action button: Sahulat green with >=44px tap target and visible focus ring */
+  .btn-primary {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-sahulat-green px-4 py-2 text-base font-semibold text-white transition-colors hover:bg-[#165C2E] focus:outline-none focus-visible:ring-2 focus-visible:ring-sahulat-blue focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  /* Secondary action button: Sahulat blue outline with >=44px tap target */
+  .btn-secondary {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border-2 border-sahulat-blue bg-white px-4 py-2 text-base font-semibold text-sahulat-blue transition-colors hover:bg-sahulat-blue/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-sahulat-blue focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  /* Card container: Mint surface, 12px radius, soft border, 24px padding, safe wrapping */
+  .card {
+    @apply min-w-0 max-w-full break-words rounded-lg border border-sahulat-green/15 bg-mint p-4 sm:p-6;
+  }
+
+  /* Form input: >=44px height, 16px text on mobile, bounded width */
+  .input {
+    @apply min-h-[44px] w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white px-4 py-2 text-base text-body placeholder:text-slate-400 focus:border-sahulat-blue focus:outline-none focus:ring-2 focus:ring-sahulat-blue/30;
+  }
+
+  /* Base status chip styling (8px radius, 8px/16px padding, readable contrast) */
+  .chip {
+    @apply inline-flex items-center gap-2 rounded-lg border px-4 py-2 text-sm font-semibold;
+  }
+
+  /* Status chip variants with high-contrast text */
+  .chip-pending {
+    @apply chip border-amber-300 bg-amber-100 text-amber-900;
+  }
+
+  .chip-confirmed {
+    @apply chip border-blue-300 bg-blue-100 text-sahulat-blue;
+  }
+
+  .chip-completed {
+    @apply chip border-emerald-300 bg-emerald-100 text-sahulat-green;
+  }
+
+  .chip-cancelled {
+    @apply chip border-red-200 bg-red-50 text-red-800;
+  }
+
+  /* Verified provider badge: green tint with high-contrast green text */
+  .badge-verified {
+    @apply inline-flex items-center gap-2 rounded-lg border border-fresh-green/30 bg-fresh-green/15 px-4 py-2 text-sm font-semibold text-sahulat-green;
+  }
+}
