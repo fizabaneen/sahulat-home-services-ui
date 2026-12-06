@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import heroVideo from '../../assets/sahulat_hero_vid.mp4';
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowRight, Check, GraduationCap, HeartPulse, Receipt, Search, Wrench } from 'lucide-react';
 import { useLanguage } from '../i18n';
@@ -101,6 +102,7 @@ function Home() {
         </div>
         <div className="relative min-h-[190px] lg:min-h-[316px]">
           <video
+            src={heroVideo}
             autoPlay
             muted
             loop
@@ -108,9 +110,7 @@ function Home() {
             preload="metadata"
             aria-hidden="true"
             className="absolute inset-0 h-full w-full object-cover object-center"
-          >
-            <source src="/assets/sahulat_hero_vid.mp4" type="video/mp4" />
-          </video>
+          />
           <div className="absolute inset-0 bg-gradient-to-r from-mint/55 via-transparent to-transparent" />
         </div>
       </section>

@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import logoAnimation from '../../assets/logo_animation.gif';
 import { MapPin } from 'lucide-react';
 import { useLanguage } from '../i18n';
 
@@ -22,7 +23,7 @@ function Footer() {
               to="/"
               className="inline-flex min-h-[56px] items-center gap-2 rounded-lg text-xl font-bold text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-sahulat-blue sm:text-2xl"
             >
-              <img src="/assets/logo_animation.gif" alt="" className="h-16 w-16 shrink-0 object-contain" />
+              <img src={logoAnimation} alt="" className="h-16 w-16 shrink-0 object-contain" />
               <span>{t('brand')}</span>
             </Link>
             <p className="mt-3 max-w-sm text-sm leading-6 text-body">{t('footer.tagline')}</p>

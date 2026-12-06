@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import logoAnimation from '../../assets/logo_animation.gif';
 import { Link, NavLink } from 'react-router-dom';
 import { Languages, Menu, X } from 'lucide-react';
 import { useLanguage } from '../i18n';
@@ -36,7 +37,7 @@ function Header() {
           to="/"
           className="inline-flex min-h-[44px] min-w-0 shrink-0 items-center gap-2 rounded-lg px-1 py-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-sahulat-blue"
         >
-          <img src="/assets/logo_animation.gif" alt="" className="h-14 w-14 shrink-0 object-contain" />
+          <img src={logoAnimation} alt="" className="h-14 w-14 shrink-0 object-contain" />
           <span className="whitespace-nowrap text-lg font-bold text-ink sm:text-xl">
             {t('brand')}
           </span>
