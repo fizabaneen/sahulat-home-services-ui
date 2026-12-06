@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
-import providerData from '../data/providers.json';
+import providerData from '../../Sahulat_Data_Pack/clean/providers.json';
 import BookingForm from '../components/BookingForm';
 import { useLanguage } from '../i18n';
 import { getProviderPriceLabel, getProviderService, isProviderVerified, normalizeProviders } from '../utils/helpers';

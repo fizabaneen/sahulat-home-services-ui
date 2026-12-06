@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { RotateCcw, SearchX } from 'lucide-react';
-import providerData from '../data/providers.json';
+import providerData from '../../Sahulat_Data_Pack/clean/providers.json';
 import ProviderCard from '../components/ProviderCard';
 import { useLanguage } from '../i18n';
 import { getProviderAreas, getProviderCategory, getProviderService, isProviderVerified, normalizeProviders } from '../utils/helpers';

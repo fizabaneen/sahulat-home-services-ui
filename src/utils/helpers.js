@@ -22,16 +22,16 @@ export function normalizeProviders(data) {
     return {
       ...provider,
       id: provider.id ?? provider.provider_id,
-      name: provider.name ?? provider.full_name ?? 'Service provider',
+      name: provider.name ?? provider.provider_name ?? provider.full_name ?? 'Service provider',
       serviceId,
       service: provider.subService ?? provider.serviceName ?? provider.service_name ?? provider.service,
       category: provider.category ?? provider.serviceCategory ?? provider.service_category,
-      areas: provider.areas ?? provider.area,
-      rating: provider.rating ?? provider.average_rating,
+      areas: provider.areas ?? provider.areas_served ?? provider.area,
+      rating: provider.rating ?? provider.rating_avg ?? provider.average_rating,
       verified: provider.verified ?? provider.isVerified ?? provider.is_verified,
-      experienceYears: provider.experienceYears ?? provider.experience_years ?? provider.experience,
-      minPrice: provider.minPrice ?? provider.min_price ?? provider.priceMin ?? provider.priceRange?.min ?? provider.price_range?.min ?? parsedRange?.[0],
-      maxPrice: provider.maxPrice ?? provider.max_price ?? provider.priceMax ?? provider.priceRange?.max ?? provider.price_range?.max ?? parsedRange?.[1],
+      experienceYears: provider.experienceYears ?? provider.experience_years ?? provider.years_experience ?? provider.experience,
+      minPrice: provider.minPrice ?? provider.min_price ?? provider.min_price_pkr ?? provider.priceMin ?? provider.priceRange?.min ?? provider.price_range?.min ?? parsedRange?.[0],
+      maxPrice: provider.maxPrice ?? provider.max_price ?? provider.max_price_pkr ?? provider.priceMax ?? provider.priceRange?.max ?? provider.price_range?.max ?? parsedRange?.[1],
       rate: provider.rate ?? provider.price ?? provider.hourly_rate,
     };
   });

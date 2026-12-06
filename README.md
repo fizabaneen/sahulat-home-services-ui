@@ -1,6 +1,6 @@
 # Sahulat | FemHack 2026
 
-Sahulat is a responsive frontend for finding and booking trusted everyday services in Karachi. It follows the Sahulat light-mode design system and keeps the hackathon scope frontend-only: provider data comes from `src/data/providers.json`, and bookings are stored in browser `localStorage`.
+Sahulat is a responsive frontend for finding and booking trusted everyday services in Karachi. It follows the Sahulat light-mode design system and keeps the hackathon scope frontend-only: provider data comes from `Sahulat_Data_Pack/clean/providers.json`, and bookings are stored in browser `localStorage`.
 
 This workspace was supplied as a React/Vite application, so the existing stack and route structure have been retained rather than replaced with a second vanilla-JavaScript implementation.
 
@@ -36,11 +36,12 @@ Inter is used for English and Noto Nastaliq Urdu for Urdu. The layout is mobile-
 ```text
 src/
 	components/   Shared navigation, provider cards, and booking form
-	data/         Provider dataset
 	pages/        Home, provider listing/profile, booking, and bookings screens
 	utils/        Provider normalization, validation, and localStorage helpers
 	i18n.js       English/Urdu dictionaries and language state
 	index.css     Sahulat tokens and shared component styles
+Sahulat_Data_Pack/clean/
+	providers.json Synthetic provider directory used by the app
 ```
 
 ## Run Locally

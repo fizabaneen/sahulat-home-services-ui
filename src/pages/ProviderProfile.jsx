@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, Briefcase, CalendarCheck, CheckCircle2, MapPin, Star } from 'lucide-react';
-import providerData from '../data/providers.json';
+import providerData from '../../Sahulat_Data_Pack/clean/providers.json';
 import { useLanguage } from '../i18n';
 import {
   formatExperienceYears,
