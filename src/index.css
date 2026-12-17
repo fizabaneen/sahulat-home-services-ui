@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -162,6 +164,7 @@ html.dark .ambient-particles span { color: #D9EEE0; opacity: 0.16; }
   /* Default page background, font family, and body text color (#2B3644) */
   body {
     @apply bg-page font-sans font-normal text-base text-body antialiased;
+    font-family: 'Bricolage Grotesque', sans-serif;
   }
 
   /* Nastaliq needs more vertical room to keep its connected glyphs legible. */
