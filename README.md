@@ -1,5 +1,20 @@
 # Sahulat | FemHack 2026
 
+## Project overview
+
+### Problem
+
+Finding local service providers and comparing availability can be difficult.
+
+### Architecture
+
+A React and Vite frontend uses a synthetic provider directory, localStorage for bookings and English/Urdu language support.
+
+### Impact
+
+Demonstrates searchable provider profiles, validated booking forms and a bilingual mobile-first experience.
+
+
 Sahulat is a responsive frontend for finding and booking trusted everyday services in Karachi. It follows the Sahulat light-mode design system and keeps the hackathon scope frontend-only: provider data comes from `Sahulat_Data_Pack/clean/providers.json`, and bookings are stored in browser `localStorage`.
 
 This workspace was supplied as a React/Vite application, so the existing stack and route structure have been retained rather than replaced with a second vanilla-JavaScript implementation.
@@ -76,7 +91,7 @@ GitHub Copilot was used to assist with code scaffolding, UI styling, and impleme
 
 Created by **Fiza Baneen Khan**, Software Engineer, for Hackathon 2026 at Saylani Ibn-e-Adam.
 
-- [LinkedIn](https://linkedin.com/infizabaneen)
+- [LinkedIn](https://www.linkedin.com/in/fizabaneen/)
 - [GitHub](https://github.com/fizabaneen)
 - [X](https://x.com/fizabaneen)
 - [Portfolio](https://www.fizabaneen.com)
